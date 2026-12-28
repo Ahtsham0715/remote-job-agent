@@ -3,11 +3,6 @@ import json
 import re
 from urllib.parse import urlparse
 
-import helpers.date_helper
-import helpers.file_helper
-import helpers.string_helper
-import helpers.validation_helper
-
 ALLOWED = {'jobs.lever.co', 'jobs.eu.lever.co'}
 
 def allowed_url(url):

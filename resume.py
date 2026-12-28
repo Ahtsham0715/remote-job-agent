@@ -7,12 +7,6 @@ from reportlab.lib.enums import TA_CENTER
 from reportlab.lib.pagesizes import A4
 from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, KeepTogether
 
-import helpers.date_helper
-import helpers.file_helper
-import helpers.string_helper
-import helpers.validation_helper
-
-
 def documents(job, profile, folder, max_projects=5):
     folder.mkdir(parents=True, exist_ok=True)
     text = job['description'].lower()

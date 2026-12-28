@@ -9,12 +9,6 @@ from pathlib import Path
 from urllib.parse import urlparse
 import agent
 
-import helpers.date_helper
-import helpers.file_helper
-import helpers.string_helper
-import helpers.validation_helper
-
-
 def request(path, payload=None, content_type='application/json'):
     origin = os.environ.get('DASHBOARD_URL', '').rstrip('/')
     parsed = urlparse(origin)
